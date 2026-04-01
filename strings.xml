@@ -1,0 +1,6 @@
+<resources>
+    <!-- Privacy Policy Content -->
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_effective">Effective Date: April 1, 2026</string>
+    <string name="privacy_policy_body">Daily does not collect, store, or share any personal data. All task data is stored locally on your device and is never transmitted to external servers.\n\nPermissions used:\n• POST_NOTIFICATIONS – to send task reminders\n• SCHEDULE_EXACT_ALARM – for precise alarm scheduling\n• RECEIVE_BOOT_COMPLETED – to reschedule alarms after device restart\n• INTERNET – for in-app purchases via Google Play\n\nIn-App Purchases: Payment processing is handled entirely by Google Play. Daily does not have access to your payment details.\n\nContact: For privacy questions contact us at dailyapp.support@gmail.com</string>
+</resources>
